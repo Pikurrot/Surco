@@ -28,6 +28,7 @@ Android 7.0 or later · 4 MB · 11 languages
 - **Gestures that follow your finger.** Swipe between tabs, pull up the player, skip songs.
 - **Lyrics** from your own `.lrc` files, and a **sleep timer**.
 - **Home screen widgets**, three of them.
+- **Yours to keep.** Export a backup of your playlists, history and settings, and bring your play counts over from Musicolet.
 
 ## It gets to know you
 
